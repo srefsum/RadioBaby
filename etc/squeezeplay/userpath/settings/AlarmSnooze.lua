@@ -1,0 +1,1 @@
+settings = {alarmRepeat=1,alarmDays="0111100",alarmNext=1773635040,}

@@ -1,0 +1,1 @@
+settings = {idleTimeout=30000,alsaPlaybackPeriodCount=2,sleepTimeout=600000,alsaPlaybackBufferTime=20000,cleanReboot=false,initTimeout=60000,brightnessControl="automatic",hibernateTimeout=1200000,alsaPlaybackDevice="default",brightnessMinimal=20,brightness=62,alsaSampleSize=16,alsaCaptureDevice="dac",}

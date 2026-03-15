@@ -1,0 +1,1 @@
+settings = {enableAudio=1,squeezeNetwork=false,serverUuid="f71515bb-82e9-4cc2-9fec-a453553562fd",captureVolume=40,volume=26,serverInit={mac="d8:3a:dd:b8:b7:74",ip="192.168.86.41",},serverName="lsm",playerInit={name="Squeezebox Sigvald",model="baby",},powerState="off",}

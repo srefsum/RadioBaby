@@ -1,0 +1,1 @@
+settings = {hours="24",dateformat="%d. %B %Y",shortdateformat="%d.%m.%Y",weekstart="Sunday",}

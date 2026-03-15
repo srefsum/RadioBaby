@@ -1,0 +1,1 @@
+settings = {whenStopped="false:false",whenOff="Clock:openDetailedClockBlack",timeout=30000,whenPlaying="NowPlaying:openScreensaver",}

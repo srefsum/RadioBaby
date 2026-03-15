@@ -1,0 +1,1 @@
+settings = {playerId="00:04:20:29:26:36",serverUuid="f71515bb-82e9-4cc2-9fec-a453553562fd",currentPlayer="00:04:20:29:26:36",serverInit={mac="d8:3a:dd:b8:b7:74",ip="192.168.86.41",},squeezeNetwork=false,playerInit={name="Squeezebox Sigvald",model="baby",},serverName="lsm",}

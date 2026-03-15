@@ -1,0 +1,1 @@
+settings = {FullscreenSkin="jive_midnight.png",QVGAportraitSkin="jive_encore.png",QVGAlandscapeSkin="bb_encore.png",WQVGAsmallSkin="fab4_encore.png",["00:04:20:29:26:36"]="applets/SetupWallpaper/wallpaper/bb_allegro.png",WQVGAlargeSkin="fab4_encore.png",}

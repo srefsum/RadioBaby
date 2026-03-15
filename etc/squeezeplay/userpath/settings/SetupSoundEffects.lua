@@ -1,0 +1,1 @@
+settings = {WINDOWSHOW=true,SHUTDOWN=true,DOCKING=true,SELECT=true,BUMP=true,CLICK=true,PLAYBACK=true,_VOLUME=75,WINDOWHIDE=true,JUMP=true,STARTUP=true,}

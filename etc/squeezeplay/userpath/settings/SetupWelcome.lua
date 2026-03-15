@@ -1,0 +1,1 @@
+settings = {setupDone=true,registerDone=true,}

@@ -1,0 +1,1 @@
+settings = {fullscreen=false,source="http",["http.path"]="http://www.mysqueezebox.com/static/images/imageviewer/sbradio.lst",ordering="sequential",rotation=false,transition="fade",["card.path"]="/media",delay=10000,textinfo=false,}
